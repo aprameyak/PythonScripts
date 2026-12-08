@@ -1,35 +1,48 @@
-# Python Scripts Collection
+# PythonScripts
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
-![Pygame](https://img.shields.io/badge/Pygame-000000?logo=pygame&logoColor=white&style=for-the-badge)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white&style=for-the-badge)
+A collection of Python games and automation scripts written in 8th grade.
 
-## About
+## Overview
 
-A collection of Python scripts and games created during 8th grade, including simple games, web automation tools, and utility programs.
+PythonScripts holds small Python programs from middle school: a few games and some browser automation scripts built with Pygame and Selenium.
 
 ## Features
 
-- **Games**:
-  - Number Guessing Game
-  - Wordle Clone
-  - Simple Movement Game
-  - Pong Game
-- **Web Automation**:
-  - Google Sign-in
-  - Amazon Product Search
-  - Twitter Automation
-  - School Portal Automation
-- **Drawing Tools**:
-  - Turtle Drawing Program
-- **Utilities**:
-  - Array Sorting Implementation
+- Games: a number guessing game, a Wordle clone, a simple movement game and Pong
+- Automation: Google sign-in, Twitter and a school portal script
 
-## Technology Stack
+## Tech Stack
 
-- **Language**: Python 3.x
-- **Libraries**: 
-  - Pygame for game development
-  - Selenium for web automation
-  - Colorama for terminal colors
-  - English-words for word lists
+- **Language:** Python 3
+- **Tools:** Pygame, Selenium, Colorama, english-words
+
+## Architecture
+
+Two folders of standalone scripts: `games/` (`number_guess.py`, `bootleg_wordle.py`, `simple_movement.py`, `pong.py`) and `automation/` (`google_signin.py`, `twitter_auto.py`, `school_portal.py`).
+
+## Getting Started
+
+### Prerequisites
+
+- Python 3 and pip
+- Chrome and a matching driver for the Selenium scripts
+
+### Installation
+
+```sh
+git clone https://github.com/aprameyak/PythonScripts.git
+cd PythonScripts
+pip install -r requirements.txt
+```
+
+### Usage
+
+Run any script directly:
+
+```sh
+python games/pong.py
+```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
